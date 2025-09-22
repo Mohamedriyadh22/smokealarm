@@ -13,5 +13,6 @@ Components :
 - Jumper Wires  
 
 How It Works :
+
 The MQ-2 sensor detects smoke or gas. If the level goes above a set limit, it sends a signal to the Arduino.  
 The Arduino then activates the LED and the buzzer. When the smoke or gas is gone, the system goes back to normal.
